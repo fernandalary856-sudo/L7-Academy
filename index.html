@@ -1,54 +1,177 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#082b63">
-  <meta name="description" content="L7 Academy — futebol e futsal para todos.">
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <title>L7 Academy</title>
-  <style>
-    :root{--navy:#082b63;--blue:#1266c3;--ice:#eef5ff;--white:#fff}
-    *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(160deg,#082b63,#1266c3);color:#102544;min-height:100vh}
-    .wrap{max-width:760px;margin:auto;padding:22px 16px 40px}
-    header{text-align:center;color:white;padding:24px 12px 28px}
-    .eagle{width:76px;height:76px;margin:0 auto 12px;border:2px solid #fff;border-radius:22px;display:grid;place-items:center;font-size:42px}
-    h1{font-size:32px;margin:8px 0 5px;letter-spacing:1px}header p{margin:0;color:#dceaff}
-    .panel{background:white;border-radius:22px;padding:22px;box-shadow:0 14px 36px #00183d55}
-    .intro{margin:0 0 18px;color:#49617e;line-height:1.5}
-    .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-    a.tile{display:block;text-decoration:none;color:var(--navy);background:var(--ice);border:1px solid #d8e7fb;border-radius:15px;padding:17px 14px;min-height:112px}
-    .tile b{display:block;font-size:16px;margin:8px 0 5px}.tile small{color:#58708e;line-height:1.35}
-    .ico{font-size:24px}.primary{display:block;text-align:center;background:var(--blue);color:white!important;padding:16px;border-radius:14px;text-decoration:none;font-weight:bold;margin:18px 0 10px}
-    .secondary{display:block;text-align:center;color:var(--blue);font-weight:bold;text-decoration:none;padding:12px}
-    footer{text-align:center;color:#dceaff;font-size:12px;padding:20px 8px}
-    @media(max-width:430px){.grid{grid-template-columns:1fr 1fr}.panel{padding:17px}.tile{padding:14px 11px!important}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#082b63">
+<meta name="description" content="L7 Academy - Transformando vidas pelo esporte e atitude.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>L7 Academy</title>
+
+<style>
+:root {
+  --navy:#082b63;
+  --blue:#1266c3;
+  --ice:#eef5ff;
+  --white:#fff;
+}
+* {box-sizing:border-box}
+body {
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#edf4ff;
+ color:#102544;
+}
+.wrap {max-width:760px;margin:auto;padding:20px 16px}
+header {
+ background:linear-gradient(145deg,#061d48,#1266c3);
+ color:white;text-align:center;
+ padding:32px 20px 38px;
+ border-radius:24px;
+}
+.logo {width:115px;height:115px;object-fit:contain;border-radius:22px}
+h1 {font-size:30px;margin:12px 0 6px;letter-spacing:2px}
+header p {margin:0;color:#dceaff}
+.tag {
+ display:inline-block;margin-top:18px;
+ border:1px solid #ffffff66;
+ padding:8px 15px;border-radius:30px;
+ font-size:12px;
+}
+.panel {
+ background:white;border-radius:22px;
+ padding:22px;margin-top:18px;
+ box-shadow:0 8px 25px #082b6312;
+}
+h2 {font-size:21px;color:var(--navy);margin:0 0 10px}
+.intro {color:#58708e;line-height:1.6}
+.primary {
+ display:block;text-align:center;
+ background:var(--blue);color:white;
+ padding:17px;border-radius:14px;
+ text-decoration:none;font-weight:bold;
+ margin:18px 0;
+}
+.grid {display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile {
+ display:block;text-decoration:none;
+ color:var(--navy);background:var(--ice);
+ border:1px solid #d8e7fb;
+ border-radius:16px;padding:17px 13px;
+ min-height:115px;
+}
+.tile b {display:block;margin:9px 0 5px}
+.tile small {color:#58708e;line-height:1.4}
+.ico {font-size:26px}
+.section {margin-top:25px}
+.notice {
+ background:#e8f1ff;border-radius:14px;
+ padding:15px;color:#24466f;line-height:1.5;
+}
+footer {
+ text-align:center;color:#71839c;
+ font-size:12px;padding:25px 8px;
+}
+@media(max-width:390px) {
+ .grid {grid-template-columns:1fr 1fr}
+ .panel {padding:16px}
+ .tile {padding:13px 10px}
+}
+</style>
 </head>
+
 <body>
-  <main class="wrap">
-    <header>
-      <div class="eagle" aria-hidden="true">🦅</div>
-      <h1>L7 ACADEMY</h1>
-      <p>Transformando vidas pelo esporte e atitude.</p>
-    </header>
-    <section class="panel">
-      <p class="intro">Bem-vindo(a)! Futebol e futsal, feminino e masculino. Acesse os canais e faça seu cadastro para a temporada.</p>
-      <a class="primary" href="https://docs.google.com/forms/d/e/1FAIpQLSebbylaw5fq6PSD2XYPOi59QIjT-L2s8c1LVFd-0eNQfoQZMA/viewform" target="_blank" rel="noopener">📝 Cadastro de atletas 2027</a>
-      <div class="grid">
-        <a class="tile" href="https://www.instagram.com/l7.sport.acdmy/" target="_blank" rel="noopener"><span class="ico">📸</span><b>Instagram</b><small>Acompanhe novidades e atividades.</small></a>
-        <a class="tile" href="https://wa.me/5516994207671" target="_blank" rel="noopener"><span class="ico">💬</span><b>WhatsApp</b><small>Fale diretamente com a L7.</small></a>
-        <a class="tile" href="https://www.tiktok.com/" target="_blank" rel="noopener"><span class="ico">🎥</span><b>TikTok</b><small>Vídeos e conteúdos da L7.</small></a>
-        <a class="tile" href="https://docs.google.com/forms/d/e/1FAIpQLSebbylaw5fq6PSD2XYPOi59QIjT-L2s8c1LVFd-0eNQfoQZMA/viewform" target="_blank" rel="noopener"><span class="ico">⚽</span><b>L7 Experience</b><small>Cadastre seu interesse e escolha seu vínculo.</small></a>
-      </div>
-    </section>
-    <footer>© L7 Academy · Futebol e Futsal · Feminino e Masculino</footer>
-  </main>
-  <script>
-    if ("serviceWorker" in navigator) {
-      window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(()=>{}));
-    }
-  </script>
+<main class="wrap">
+
+<header>
+ <img class="logo" src="icon-512.png" alt="L7 Academy">
+ <h1>L7 ACADEMY</h1>
+ <p>Transformando vidas pelo esporte e atitude.</p>
+ <span class="tag">FUTEBOL • FUTSAL • FORMAÇÃO</span>
+</header>
+
+<section class="panel">
+ <h2>Bem-vindo à L7 Academy!</h2>
+ <p class="intro">
+ Uma academia esportiva para desenvolver talentos,
+ formar atletas e transformar vidas através do esporte.
+ Futebol e futsal, masculino e feminino
+ </p>
+
+ <a class="primary"
+ href="https://docs.google.com/forms/d/e/1FAIpQLSebbylaw5fq6PSD2XYPOi59QIjT-L2s8c1LVFd-0eNQfoQZMA/viewform"
+ target="_blank" rel="noopener">
+ 📝 CADASTRO DE ATLETAS 2027
+ </a>
+
+ <div class="grid">
+  <a class="tile" href="https://www.instagram.com/l7.sport.acdmy/" target="_blank" rel="noopener">
+   <span class="ico">📸</span>
+   <b>Instagram</b>
+   <small>Novidades, treinos e resultados.</small>
+  </a>
+
+  <a class="tile" href="https://wa.me/5516994207671" target="_blank" rel="noopener">
+   <span class="ico">💬</span>
+   <b>WhatsApp</b>
+   <small>Entre em contato com a L7.</small>
+  </a>
+
+  <a class="tile" href="https://www.tiktok.com/" target="_blank" rel="noopener">
+   <span class="ico">🎥</span>
+   <b>TikTok</b>
+   <small>Vídeos e conteúdos esportivos.</small>
+  </a>
+
+  <a class="tile" href="https://docs.google.com/forms/d/e/1FAIpQLSebbylaw5fq6PSD2XYPOi59QIjT-L2s8c1LVFd-0eNQfoQZMA/viewform" target="_blank" rel="noopener">
+   <span class="ico">⚽</span>
+   <b>L7 Experience</b>
+   <small>Conheça nossas experiências esportivas.</small>
+  </a>
+ </div>
+
+ <div class="section">
+  <h2>Área do atleta</h2>
+  <div class="grid">
+   <a class="tile" href="https://wa.me/5516994207671?text=Olá!%20Quero%20informações%20sobre%20mensalidades%20da%20L7.">
+    <span class="ico">📋</span>
+    <b>Mensalistas</b>
+    <small>Informações sobre planos e mensalidades.</small>
+   </a>
+
+   <a class="tile" href="https://wa.me/5516994207671?text=Olá!%20Quero%20informações%20sobre%20competições%20da%20L7.">
+    <span class="ico">🏆</span>
+    <b>Competições</b>
+    <small>Informações sobre torneios e copinhas.</small>
+   </a>
+  </div>
+ </div>
+
+ <div class="section">
+  <h2>Faça parte da nossa história!</h2>
+  <div class="notice">
+   Na L7 Academy, cada atleta tem uma oportunidade
+   de evoluir, aprender e conquistar novos objetivos.
+   <strong>Seu próximo capítulo começa aqui!</strong>
+  </div>
+ </div>
+</section>
+
+<footer>
+ © 2027 L7 Academy<br>
+ Futebol e Futsal · Masculino e Feminino
+</footer>
+
+</main>
+
+<script>
+if ("serviceWorker" in navigator) {
+ window.addEventListener("load", () => {
+  navigator.serviceWorker.register("./service-worker.js").catch(()=>{});
+ });
+}
+</script>
 </body>
 </html>
