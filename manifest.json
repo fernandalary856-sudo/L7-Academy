@@ -1,12 +1,4 @@
-{
-  "name": "L7 Academy",
-  "short_name": "L7 Academy",
-  "description": "Futebol e futsal, feminino e masculino.",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#082b63",
-  "theme_color": "#082b63",
-  "icons"
+
 {
   "name": "L7 Academy",
   "short_name": "L7 Academy",
@@ -30,4 +22,3 @@
     }
   ]
 }
-
